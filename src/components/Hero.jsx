@@ -67,7 +67,7 @@ const Hero = () => {
             View Projects
           </a>
           <a
-            href="/Hariom_Sharan_MERN_Resume.pdf"
+            href="/Hariom_Sharan_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] border-b border-white/20 pb-1 hover:border-gold transition-all"
